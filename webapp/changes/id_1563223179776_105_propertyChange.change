@@ -1,0 +1,42 @@
+{
+	"fileName": "id_1563223179776_105_propertyChange",
+	"fileType": "change",
+	"changeType": "propertyChange",
+	"moduleName": "",
+	"reference": "ZCSDDELVOP_STATUS.Component",
+	"packageName": "$TMP",
+	"content": {
+		"property": "height",
+		"newValue": "450px"
+	},
+	"selector": {
+		"id": "ZCSDDELVOP_STATUS::sap.suite.ui.generic.template.ListReport.view.ListReport::ZCSD_DELV_OP_STATUS--listReport",
+		"type": "sap.ui.comp.smarttable.SmartTable",
+		"idIsLocal": false
+	},
+	"layer": "CUSTOMER_BASE",
+	"texts": {},
+	"namespace": "apps/ZCSDDELVOP_STATUS/changes/",
+	"projectId": "ZCSDDELVOP_STATUS",
+	"creation": "2019-07-15T20:39:51.418Z",
+	"originalLanguage": "EN",
+	"conditions": {},
+	"context": "",
+	"support": {
+		"generator": "Change.createInitialFileContent",
+		"service": "",
+		"user": "",
+		"sapui5Version": "1.67.1",
+		"sourceChangeFileName": "",
+		"compositeCommand": ""
+	},
+	"oDataInformation": {},
+	"dependentSelector": {},
+	"validAppVersions": {
+		"creation": "1.0.0",
+		"from": "1.0.0",
+		"to": "1.0.0"
+	},
+	"jsOnly": false,
+	"variantReference": ""
+}
